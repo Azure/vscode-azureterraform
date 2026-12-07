@@ -6,6 +6,25 @@ documented in this file.
 Check [Keep a Changelog](https://keepachangelog.com/) for recommendations on
 how to structure this file.
 
+## [0.10.6]
+
+### Changed for 0.10.6
+
+- Updated package dependencies:
+  - `@types/lodash`: `4.17.27` to `4.17.28`
+  - `@typescript-eslint/eslint-plugin`: `8.72.1` to `8.74.0`
+  - `@typescript-eslint/parser`: `8.72.1` to `8.74.0`
+  - `axios`: `1.21.0` to `1.21.1`
+  - `brace-expansion`: `5.0.12` to `5.1.2`
+  - `cross-spawn`: `7.0.6` to `7.1.2`
+  - `eslint`: `10.13.0` to `10.16.0`
+  - `eslint-config-prettier`: `10.1.8` to `10.1.9`
+  - `fast-xml-parser`: `5.11.2` to `5.12.1`
+  - `minimatch`: `10.2.5` and `10.2.6` to `11.0.9`
+  - `prettier`: `3.9.10` to `3.10.1`
+  - `semver`: `7.8.5` to `7.8.6`
+  - `typescript-eslint`: `8.72.1` to `8.74.0`
+
 ## [0.10.5]
 
 ### Changed for 0.10.5
