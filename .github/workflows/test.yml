@@ -60,4 +60,5 @@ jobs:
         env:
           CI: true
           DISPLAY: ':99.0'
+          GITHUB_TOKEN: ${{ github.token }}
           VSCODE_VERSION: ${{ matrix.vscode }}

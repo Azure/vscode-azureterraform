@@ -44,10 +44,11 @@ function getArch(arch: string) {
 }
 
 async function getRelease(): Promise<Release> {
+  const token = process.env.GITHUB_TOKEN;
   const response = await axios.get(
     "https://api.github.com/repos/Azure/ms-terraform-lsp/releases",
     {
-      headers: {},
+      headers: token ? { Authorization: `Bearer ${token}` } : {},
     },
   );
   if (response.status == 200 && response.data.length != 0) {
